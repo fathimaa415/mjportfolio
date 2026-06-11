@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+:root {
+  --primary: brown;
+  --secondary: rgb(252, 225, 200);
+  --bg-light: rgb(245, 245, 239);
+}
+
+body {
+  background: var(--secondary);
+  color: var(--primary);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--primary);
+  color: var(--secondary);
+  padding: 20px 0;
+  text-align: center;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  background-color: white;
+  padding: 8px;
+  border-radius: 3px;
+  color: var(--primary);
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 20px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: var(--primary);
+}
+
+.hero p {
+  font-size: 2rem;
+  color: var(--primary);
+ align-items: center;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 0px;
+  transition: 0.3s ease;
+  padding: 6px 15px;
+  font: size 16px;
+  background: var(--primary);
+  color: var(--secondary);
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: var(--secondary);
+  color: var(--primary);
+}
+
+h2 {
+  text-align: center;
+  margin-top: -50px;
+  margin-bottom: 10px;
+  color: var(--primary);
+  font-size: 35px;
+}
+#about p {
+  font-size: 20px;
+}
+
+.skills-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  background-color: var(--secondary);
+}
+.skill:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+.skill {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.project-card:hover {
+  background-color: var(--primary);
+  color: white;
+}
+footer {
+  background: var(--secondary);
+  color: var(--primary);
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+}
